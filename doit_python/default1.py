@@ -1,0 +1,8 @@
+def say_myself(name, age, man=True):
+    print("나의 이름은 %s입니다."% name)
+    print("나이는 %d살입니다."% age)
+    if man:
+        print("남자")
+    else:
+        print("여자")
+        

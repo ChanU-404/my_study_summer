@@ -1,0 +1,10 @@
+# secrets & local data
+n8n-data/
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.keystore
+*.secret
